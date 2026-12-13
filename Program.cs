@@ -8,9 +8,13 @@ namespace Translator
         [STAThread]
         static void Main()
         {
-            // To customize application configuration such as set high DPI settings or default font,
-            // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
+
+            // Pencere başlığı, kaydırma çubukları ve açılır listeler de koyu görünsün
+#pragma warning disable WFO5001
+            Application.SetColorMode(SystemColorMode.Dark);
+#pragma warning restore WFO5001
+
             Application.Run(new Form1());
         }
     }
