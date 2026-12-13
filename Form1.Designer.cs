@@ -150,7 +150,7 @@ namespace Translator
             lblLogo.ForeColor = Color.FromArgb(230, 230, 234);
             lblLogo.Location = new Point(16, 12);
             lblLogo.Name = "lblLogo";
-            lblLogo.Size = new Size(76, 36);
+            lblLogo.Size = new Size(88, 36);
             lblLogo.TabIndex = 0;
             lblLogo.Text = "çevir.";
             lblLogo.TextAlign = ContentAlignment.MiddleLeft;
@@ -363,7 +363,7 @@ namespace Translator
             btnGecmisTemizle.ForeColor = Color.FromArgb(184, 188, 198);
             btnGecmisTemizle.Location = new Point(838, 0);
             btnGecmisTemizle.Name = "btnGecmisTemizle";
-            btnGecmisTemizle.Size = new Size(130, 32);
+            btnGecmisTemizle.Size = new Size(160, 32);
             btnGecmisTemizle.TabIndex = 1;
             btnGecmisTemizle.Text = "Geçmişi temizle";
             btnGecmisTemizle.UseVisualStyleBackColor = false;
